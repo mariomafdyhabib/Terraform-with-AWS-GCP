@@ -1,0 +1,7 @@
+project_id          = "playground-s-11-ec2c958b"
+region              = "us-central1"
+zone                = "us-central1-a"
+public_subnet_cidr  = "10.0.2.0/24"
+instance_type       = "e2-micro"
+image               = "ubuntu-os-cloud/ubuntu-2204-lts"
+# ssh_pub_key_path    = "~/.ssh/id_rsa.pub"

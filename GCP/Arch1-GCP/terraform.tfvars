@@ -1,0 +1,8 @@
+project_id          = "playground-s-11-ec2c958b"
+region              = "us-central1"
+zone                = "us-central1-a"
+vpc_cidr            = "10.0.0.0/16"
+public_subnet_cidr  = "10.0.1.0/24"
+private_subnet_cidr = "10.0.2.0/24"
+instance_type       = "e2-micro"
+image               = "ubuntu-os-cloud/ubuntu-2204-lts"
